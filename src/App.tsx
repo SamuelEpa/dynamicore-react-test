@@ -1,12 +1,32 @@
-import UserList from "./components/UserList";
-import { users } from "./data/users";
+import { useNavigate } from "react-router-dom";
 
 const App = () => {
+  const navigate = useNavigate();
+
   return (
-    <div className="w-full min-h-screen flex items-center justify-center p-6">
-        <UserList users={users} />
+    <div className="min-h-screen flex items-center justify-center p-6 bg-linear-to-br from-blue-100 to-white">
+      <div className="w-full max-w-2xl text-center">
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <button
+            onClick={() => navigate("/users")}
+            className="px-6 py-4 rounded-2xl shadow-lg bg-white hover:shadow-xl transition flex items-center justify-center gap-3 border border-gray-100"
+            aria-label="Ver lista de usuarios"
+          >
+            <span className="text-lg font-medium"> Ver Lista de Usuarios</span>
+          </button>
+
+          <button
+            onClick={() => navigate("/form")}
+            className="px-6 py-4 rounded-2xl shadow-lg bg-linear-to-r from-blue-600 to-blue-500 text-white hover:from-blue-700 hover:to-blue-600 transition flex items-center justify-center gap-3"
+            aria-label="Ir al formulario"
+          >
+            <span className="text-lg font-medium">Ir al Formulario</span>
+          </button>
+        </div>
+      </div>
     </div>
   );
 };
 
-export default App
+export default App;
