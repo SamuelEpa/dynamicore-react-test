@@ -7,6 +7,12 @@ const App = () => {
     <div className="min-h-screen flex items-center justify-center p-6 bg-linear-to-br from-blue-100 to-white">
       <div className="w-full max-w-2xl text-center">
 
+        <div>
+          <img src="/dynamicoreLogo.jpg" alt="Logo" className="w-52 h-52  mx-auto rounded-2xl mb-8" />
+          <div className="text-6xl font-bold text-[#0B6BDC] mb-16">
+          Welcome!
+        </div>
+        </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           <button
             onClick={() => navigate("/users")}
